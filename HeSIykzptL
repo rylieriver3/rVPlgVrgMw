@@ -1,0 +1,12 @@
+```python
+import random
+
+names = ["Alice", "Bob", "Charlie", "David", "Eve"]
+random.shuffle(names)
+
+for name in names:
+    if len(name) % 2 == 0:
+        print(f"{name} has an even number of letters.")
+    else:
+        print(f"{name} has an odd number of letters.")
+```
